@@ -45,7 +45,7 @@ const mobileLinks = [
 
 const accountLinks = [
   { label: "My Profile", href: "/profile", icon: FaRegUser },
-  { label: "My Orders", href: "/allorders", icon: FaBoxOpen },
+  { label: "My Orders", href: "/myorder", icon: FaBoxOpen },
   { label: "My Wishlist", href: "/wishlist", icon: FaRegHeart },
   { label: "Addresses", href: "/profile/addresses", icon: FaRegAddressBook },
   { label: "Settings", href: "/profile/settings", icon: FaGear },
